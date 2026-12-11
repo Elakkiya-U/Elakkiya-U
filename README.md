@@ -2,6 +2,9 @@
 
 **CRM & Customer Success Professional | Lead Generation | Pipeline Optimization**
 📍 Chennai, India · 6 years in customer success and client relationship management
+📧 E-mail me: elakkiya.u@outlook.com
+
+---
 
 I help businesses generate qualified leads, clean up their CRM, and turn pipelines into predictable revenue.
 
@@ -11,7 +14,7 @@ I help businesses generate qualified leads, clean up their CRM, and turn pipelin
 
 ---
 
-## 🔧 What I do
+##  What I do
 - Lead generation and prospect research for B2B companies
 - CRM setup, data cleanup, and workflow automation
 - Sales pipeline and funnel analysis
@@ -23,7 +26,7 @@ I help businesses generate qualified leads, clean up their CRM, and turn pipelin
 | Project | Description | Tools |
 |---|---|---|
 | [Aurora Leads Website](link-to-repo) | Freelance lead-gen and CRM services site | Bolt, Claude, Grok |
-| [CRM Pipeline Analysis](link-to-repo) | Funnel analysis showing [metric] improvement | Excel, SQL, Notio] |
+| [CRM Pipeline Analysis](link-to-repo) | Funnel analysis showing [metric] improvement | Excel, SQL, Notion |
 | [Lead Gen Templates](link-to-repo) | Lead scoring, outreach sequences, CRM field setup | Power BI, Zoho, Trello |
 | [Real Estate Sales Playbook](link-to-repo) | Recruiting and training process for land sales team | Excel, Tableau |
 
@@ -36,9 +39,9 @@ I help businesses generate qualified leads, clean up their CRM, and turn pipelin
 
 ---
 ## 🛠 Skills
-CRM Management · Lead Generation · Pipeline Optimization · Customer Success · Data Analysis · Team Training · 
+CRM Management · Lead Generation · Pipeline Optimization · Customer Success · Data Analysis · Team Training · Data Modelling
 
-## Tech Stack
+## 🔧 Tech Stack
 
 <!-- CRM -->
 
@@ -56,7 +59,6 @@ CRM Management · Lead Generation · Pipeline Optimization · Customer Success �
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
 ![Asana](https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
 ![Zoom](https://img.shields.io/badge/Zoom-0B5CFF?style=for-the-badge&logo=zoom&logoColor=white)
 ![Google Meet](https://img.shields.io/badge/Google%20Meet-00897B?style=for-the-badge&logo=googlemeet&logoColor=white)
 
@@ -88,5 +90,4 @@ CRM Management · Lead Generation · Pipeline Optimization · Customer Success �
 ---
 
 ## 📫 Let's work together
-Need leads or a cleaner CRM? Visit [Aurora Leads](https://freelance-lead-gener-cv6o.bolt.host/) or 📧[E-mail me](elakkiya.u@outlook.com)
----
+Need leads or a cleaner CRM? Visit [Aurora Leads](https://freelance-lead-gener-cv6o.bolt.host/) 
