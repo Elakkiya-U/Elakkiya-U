@@ -22,10 +22,10 @@ I help businesses generate qualified leads, clean up their CRM, and turn pipelin
 ## 🚀 Featured Projects
 | Project | Description | Tools |
 |---|---|---|
-| [Aurora Leads Website](link-to-repo) | Freelance lead-gen and CRM services site | Bolt, Claude |
-| [CRM Pipeline Analysis](link-to-repo) | Funnel analysis showing [metric] improvement | [Excel / SQL / Notion] |
-| [Lead Gen Templates](link-to-repo) | Lead scoring, outreach sequences, CRM field setup | [Power BI / Zoho / Trello] |
-| [Real Estate Sales Playbook](link-to-repo) | Recruiting and training process for land sales team | [Excel / Tableau ] |
+| [Aurora Leads Website](link-to-repo) | Freelance lead-gen and CRM services site | Bolt, Claude, Grok |
+| [CRM Pipeline Analysis](link-to-repo) | Funnel analysis showing [metric] improvement | Excel, SQL, Notio] |
+| [Lead Gen Templates](link-to-repo) | Lead scoring, outreach sequences, CRM field setup | Power BI, Zoho, Trello |
+| [Real Estate Sales Playbook](link-to-repo) | Recruiting and training process for land sales team | Excel, Tableau |
 
 ---
 
